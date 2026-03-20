@@ -1,0 +1,52 @@
+[zone]
+origin = "example.com."
+ttl    = 300
+
+[[records]]
+name = "example.com."
+type = "A"
+ttl  = 300
+data = "192.168.1.1"
+
+[[records]]
+name = "example.com."
+type = "AAAA"
+ttl  = 300
+data = "::1"
+
+[[records]]
+name = "www.example.com."
+type = "CNAME"
+ttl  = 300
+data = "example.com."
+
+[[records]]
+name = "example.com."
+type = "MX"
+ttl  = 300
+prio = 10
+data = "mail.example.com."
+
+[[records]]
+name = "example.com."
+type = "NS"
+ttl  = 300
+data = "ns1.example.com."
+
+[[records]]
+name = "example.com."
+type = "TXT"
+ttl  = 300
+data = "v=spf1 include:example.com ~all"
+
+[[records]]
+name    = "example.com."
+type    = "SOA"
+ttl     = 300
+mname   = "ns1.example.com."
+rname   = "admin.example.com."
+serial  = 2024010101
+refresh = 3600
+retry   = 900
+expire  = 604800
+minimum = 300
